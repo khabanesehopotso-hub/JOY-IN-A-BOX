@@ -1,0 +1,98 @@
+body{
+margin:0;
+font-family:arial,'Segoe UI',sans-serif;
+background-color:#violet;
+}
+header{
+display:flex;
+justify-content:center;
+align-items:center;
+background:violet;
+padding:15px;
+position:relative;
+}
+.logo img{
+height:60px;
+align:center;
+}
+.logo a{
+text-decoration:none;
+color:black;
+}
+.icons{
+position:absolute,
+right:20px;
+}
+/*NAVIGATION*/
+nav{
+display:flex;
+justify-content:center;
+background:violet;
+padding:12px;
+}
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+/*CONTENT*/
+.container{
+padding:20px;
+}
+img{
+max--width:100%;
+border-radius:12px;
+margin:20px 0;
+}
+h1{
+color:#333;
+}
+Ul,ol{
+text-align:left;
+display:inline-block;
+}
+/*FOOTER*/
+footer{
+background:#333;
+color:dust pink;
+padding:20px;
+text-align:center;
+margin-top:30px;
+}
+/*FLOATING BUTTONS*/
+button.top{
+position:fixed;
+bottom:20px;
+right:20px;
+background:dust pink;
+border:none;
+padding:10px;
+}
+.whatsapp{
+position:fixed;
+bottom:70px;
+right:20px;
+background:red;
+color: dust pink;
+padding:10px;
+text-decoration:none;
+}
+/*RESPONSIVE*/
+@media (max-width:600px){nav{
+flex-direction:column;
+}
+img{
+width:100%;
+}
+
+
+
+
+
+
+
+
+
+
+
